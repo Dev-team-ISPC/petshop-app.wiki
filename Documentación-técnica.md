@@ -10,7 +10,7 @@ __________________________________________________________________________
 |   proyecto, haz clic en el siguiente enlace:                            |
 |                                                                         |
 |   > ACCESS_URL:                                                         |
-|     (https://drive.google.com/file/d/1U0ypg-wafdC_HdjitwmEDBWP9xTjrtw3) |
+|     https://drive.google.com/file/d/1U0ypg-wafdC_HdjitwmEDBWP9xTjrtw3   |
 |                                                                         |
 |_________________________________________________________________________|
 | (i) Status: Documento Verificado | Versión: 1.0 | ISPC - 2026           |
