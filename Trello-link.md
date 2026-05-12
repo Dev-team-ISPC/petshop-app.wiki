@@ -6,4 +6,4 @@
   \__|_|  \___| |_|_|\___/
 ```
 
-[link](https://trello.com/b/vo1czjbR/proyecto-integrador-petshop-app)
+[Tablero de trello](https://trello.com/b/vo1czjbR/proyecto-integrador-petshop-app)
