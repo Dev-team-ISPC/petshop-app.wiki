@@ -16,6 +16,16 @@ El sistema utiliza una arquitectura desacoplada (Frontend y Backend independient
 * **Seguridad:** Uso de variables de entorno (`.env`) para proteger credenciales.
 
 
+## Diseño de la base de datos
+Para garantizar la integridad de la información y la escalabilidad del sistema PetShop, se han definido los siguientes modelos:
+1. **Diagrama Entidad-Relación (DER)**
+Este diagrama describe las entidades principales del sistema y sus relaciones lógicas (1:N), permitiendo visualizar cómo se vinculan los usuarios con sus mascotas y los productos con sus categorías.
+![Diagrama DER](https://raw.githubusercontent.com/Dev-team-ISPC/petshop-app/main/backend/DER.jpg)
+
+2. **Modelo Relacional (Esquema de Tablas)**
+Detalle técnico de la implementación en MySQL, especificando tipos de datos, claves primarias (PK) y claves foráneas (FK). Este modelo incluye las tablas para la gestión de turnos y el historial de vacunación.
+![Modelo Relacional](https://raw.githubusercontent.com/Dev-team-ISPC/petshop-app/main/backend/Modelo%20Relacional.jpg)
+
 
 ##  Funcionalidades Principales
 1.  **Gestión de Mascotas:** Registro completo (especie, raza, edad, peso).
