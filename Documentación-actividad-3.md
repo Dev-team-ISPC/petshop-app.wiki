@@ -7,7 +7,7 @@ __________________________________________________________________________
 |___________________________________________________________________| (_) |
 |                                                                         |
 |   Para consultar el documento completo y el análisis detallado del      |
-|   proyecto, haz clic en el siguiente enlace:                            |
+|   proyecto, haz click en el siguiente enlace:                           |
 |                                                                         |
 |   > ACCESS_URL:                                                         |
 |     https://drive.google.com/file/d/1U0ypg-wafdC_HdjitwmEDBWP9xTjrtw3   |
