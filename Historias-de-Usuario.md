@@ -27,6 +27,9 @@
 | **Estimación** | 3 Story Points |
 | **Sprint** | Sprint 1 |
 
+## Diagrama de flujo Inicio de sesión
+<img width="1408" height="768" alt="diagrama-de-flujo-PetShop app" src="https://github.com/user-attachments/assets/edbae554-9997-4dbc-936e-1b8a16a36dab" />
+
 ### Criterios de Aceptación:
 
 | CA | Escenario | Dado que | Cuando | Entonces |
